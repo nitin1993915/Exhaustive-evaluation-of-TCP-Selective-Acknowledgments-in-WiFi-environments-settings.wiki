@@ -8,5 +8,6 @@
 
 ### Week 2 (March 22 - 28, 2016)
 - Read "Performance of TCP in Multi-rate 802.11 WLANs" research paper.
-- Consulted the course instructor to design the architecture.
+- Studying and building wireless network topology.
+
 
