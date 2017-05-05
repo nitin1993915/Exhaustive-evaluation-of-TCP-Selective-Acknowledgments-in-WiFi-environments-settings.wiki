@@ -9,5 +9,11 @@
 ### Week 2 (March 22 - 28, 2016)
 - Read "Performance of TCP in Multi-rate 802.11 WLANs" research paper.
 - Studying and building wireless network topology.
+- Build Topology
 
+### Week 3 (March 29 - 4, 2016)
+- Find out tcp sack enabling option.
+- Calculated throughputs
 
+### Graph plotting
+- Plot graphs of throughputs of tcp variants 
