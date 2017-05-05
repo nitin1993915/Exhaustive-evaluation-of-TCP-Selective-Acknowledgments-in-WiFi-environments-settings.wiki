@@ -12,6 +12,7 @@
 - Build Topology
 
 ### Week 3 (March 29 - 4, 2016)
+- Installed ns3-dev
 - Find out tcp sack enabling option.
 - Calculated throughputs
 
